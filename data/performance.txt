@@ -1,0 +1,13 @@
+[2026-02-26T02:26:46.924198+00:00] implementation=qdrant_vector_index
+passages=1928
+batch_size=64
+model_name=sentence-transformers/all-MiniLM-L6-v2
+qdrant_host=localhost
+qdrant_port=6333
+qdrant_collection=lexisearch_passages
+load_passages_seconds=0.025
+qdrant_ready_seconds=0.732
+collection_setup_seconds=0.331
+embed_seconds=97.126
+upsert_seconds=2.890
+total_seconds=103.805
