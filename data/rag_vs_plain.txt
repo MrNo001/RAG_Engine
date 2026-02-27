@@ -1,0 +1,24 @@
+[2026-02-26T17:19:02.755940+00:00] RAG vs plain model comparison
+question=What is photographic film?
+model_path=C:\Users\Niko\Desktop\Qwen2.5-1.5B-Instruct
+reranker_model=cross-encoder/ms-marco-MiniLM-L-6-v2
+context_passages=5
+
+=== WITH_RAG ===
+Photographic film is a sheet of plastic coated with light-sensitive emulsion designed to capture images through exposure to light. It consists of layers including a base layer, a protective layer, a photosensitive layer containing silver halide crystals, and backing material. Exposure to light activates these crystals, turning them into latent images that can later be developed to create visible photographs.
+
+The process involves exposing the film to light through a camera's lens during a photo session. Once developed, the resulting photograph appears clear and detailed. Modern digital cameras often use sensors rather than film, though some still rely on film for certain purposes such as archival preservation. Film technology continues to evolve, with advancements like digital negative systems reducing the need for physical film storage.
+
+=== WITHOUT_RAG ===
+Photographic film is a material used in photography to capture images. It consists of a base coated with an emulsion that contains light-sensitive silver halide particles. When exposed to light, these particles change their state, which can later be developed and processed into an image on paper or other media. Film comes in various types, including color negative, black-and-white negative, and slide films for projecting images onto screens. Each type has different characteristics suited for specific applications such as portrait photography, scientific imaging, or digital video recording.
+[2026-02-27T13:55:49.071101+00:00] RAG vs plain model comparison
+question=What is photographic film?
+model_path=C:\Users\Niko\Desktop\Qwen2.5-1.5B-Instruct
+reranker_model=cross-encoder/ms-marco-MiniLM-L-6-v2
+context_passages=5
+
+=== WITH_RAG ===
+Photographic film is a sheet of plastic coated with chemicals that becomes sensitive to light. It records visual scenes by capturing images through the interaction between light and these chemicals. Once exposed, the film requires development to reveal the captured image. Different types of film vary in sensitivity to light, color capability, and ability to capture various wavelengths of light. They are typically stored in canisters to shield them from light and are designed to be used only once before becoming unusable due to loss of sensitivity to light.
+
+=== WITHOUT_RAG ===
+Photographic film is a type of media used in cameras to capture images electronically through light exposure. It consists of a thin layer (sensitized emulsion) on top of an opaque backing material, usually paper or plastic. The film contains layers that include silver halide crystals, which react to light and produce a latent image when exposed. This image can later be developed into a visible picture by treating it with chemicals that turn the silver halides back into metallic silver, creating a dark area for each exposed pixel. Film comes in various types depending on its sensitivity, speed, and intended use, such as color negative, color positive, black-and-white negative, and black-and-white positive films.
